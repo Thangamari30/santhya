@@ -1,0 +1,12 @@
+h2{
+    color:crimson;
+}
+body{
+    background-color: beige;
+    background-image: url(image.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 700px;
+    /* background-position: center center; */
+    background-attachment: fixed;
+}
